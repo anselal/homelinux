@@ -83,6 +83,7 @@ alias d="git diff $1"
 
 # Hugo
 alias hs="hugo server --noHTTPCache --disableFastRender"
+alias hsb='hugo --gc --minify'
 
 # Stow
 alias stow="stow -t ~"
